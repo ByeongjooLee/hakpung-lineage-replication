@@ -1,0 +1,124 @@
+{
+  "windows": {
+    "학위 전 10년 (−10…−1)": {
+      "advisor": {
+        "mean_resid": 0.029482590501562256,
+        "n_pairs": 1218,
+        "ci95_thesis_boot": [
+          0.027444773145068956,
+          0.031988704275079126
+        ],
+        "n_theses": 1218
+      },
+      "sibling": {
+        "mean_resid": 0.014266395317491807,
+        "n_pairs": 2676
+      },
+      "same_uni_outside_lineage": {
+        "mean_resid": -0.0011270965397591705,
+        "n_pairs": 6488
+      },
+      "base": {
+        "mean_resid": -0.00020843339184096286,
+        "n_pairs": 474145
+      }
+    },
+    "학위 전후 (−3…+3)": {
+      "advisor": {
+        "mean_resid": 0.02783347631503179,
+        "n_pairs": 1015,
+        "ci95_thesis_boot": [
+          0.025270166891372063,
+          0.030472604467466972
+        ],
+        "n_theses": 1015
+      },
+      "sibling": {
+        "mean_resid": 0.019747064515503496,
+        "n_pairs": 3729
+      },
+      "same_uni_outside_lineage": {
+        "mean_resid": -0.0010836261445121877,
+        "n_pairs": 6037
+      },
+      "base": {
+        "mean_resid": -0.0002514546983053372,
+        "n_pairs": 456741
+      }
+    },
+    "학위 후 10년 (+1…+10)": {
+      "advisor": {
+        "mean_resid": 0.022849418057580666,
+        "n_pairs": 790,
+        "ci95_thesis_boot": [
+          0.020025929037177356,
+          0.025539400305467124
+        ],
+        "n_theses": 790
+      },
+      "sibling": {
+        "mean_resid": 0.019401649154808603,
+        "n_pairs": 4598
+      },
+      "same_uni_outside_lineage": {
+        "mean_resid": -0.0008607726344326339,
+        "n_pairs": 5628
+      },
+      "base": {
+        "mean_resid": -0.00025494100445874057,
+        "n_pairs": 441930
+      }
+    },
+    "위약: 학위 11년 뒤 이후 (+11…+30)": {
+      "advisor": {
+        "mean_resid": 0.013465618098221008,
+        "n_pairs": 151,
+        "ci95_thesis_boot": [
+          0.0073580416025356525,
+          0.019042825533767422
+        ],
+        "n_theses": 151
+      },
+      "sibling": {
+        "mean_resid": 0.014714431899539094,
+        "n_pairs": 2916
+      },
+      "same_uni_outside_lineage": {
+        "mean_resid": -0.0009573416582154826,
+        "n_pairs": 2459
+      },
+      "base": {
+        "mean_resid": -0.00023335530405650795,
+        "n_pairs": 202196
+      }
+    },
+    "위약: 학위 11년 전 이전 (−30…−11)": {
+      "advisor": {
+        "mean_resid": 0.02352178549293531,
+        "n_pairs": 642,
+        "ci95_thesis_boot": [
+          0.020205989528845412,
+          0.026525343532930734
+        ],
+        "n_theses": 642
+      },
+      "sibling": {
+        "mean_resid": 0.010849132505671249,
+        "n_pairs": 344
+      },
+      "same_uni_outside_lineage": {
+        "mean_resid": -0.0007795324665691123,
+        "n_pairs": 3577
+      },
+      "base": {
+        "mean_resid": -0.00018708951144413852,
+        "n_pairs": 227595
+      }
+    }
+  },
+  "identification": {
+    "top1_same_uni_rate": 0.3453287197231834,
+    "chance_top1_same_uni": 0.12584237683035715,
+    "n_edges": 1461
+  }
+}
